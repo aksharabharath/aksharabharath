@@ -1,34 +1,73 @@
 # Hi, I'm Akshara! 👋
-### Aspiring Data Scientist | Specializing in Computational Astrophysics & Geospatial Remote Sensing
 
-Welcome to my research portfolio! I am a sophomore at American High School dedicated to mastering the mathematical and programming fundamentals of data science.
+![Profile Views](https://komarev.com/ghpvc/?username=aksharabharath&color=blue)
 
----
+### Aspiring AI Engineer | Machine Learning for Science & Real-World Systems
 
-##  What I'm Up To
+Welcome to my research and engineering portfolio! I am a sophomore at American High School exploring the intersection of **machine learning, computational science, and AI-powered systems**.
 
--  I’m currently working on Building a foundational Python machine learning portfolio from scratch, starting with my `exoplanet-density-predictor` and `satellite-pixel-classifier` repositories.
--  I’m currently learning Core computer science syntax (loops, boolean logic gates, string filtering) through the Foothill-De Anza College District, alongside advanced data table manipulation using `NumPy` and `Pandas`.
--  I’m looking to collaborate on Sharing open-source scripts and data-parsing tools with fellow student researchers and Science Olympiad competitors.
--  I’m looking for help with Mastering matrix transformations and data-cleaning edge cases as I scale up my machine learning models.
+I build projects involving **scientific machine learning, geospatial data analysis, and AI infrastructure**, with interests spanning computational astrophysics, Earth observation, and applied artificial intelligence.
 
 ---
 
-## My Data Science Stack
+## What I'm Working On
+
+- Building machine learning projects using real-world datasets, including:
+  - `exoplanet-classification-ml` — analyzing planetary and stellar properties using NASA Exoplanet Archive data
+  - `satellite-pixel-classifier` — exploring machine learning approaches for geospatial remote sensing
+
+- Developing AI-powered systems that combine machine learning with practical applications, including:
+  - Voice AI infrastructure and automated calling systems
+  - Data-driven decision-making pipelines
+
+- Strengthening foundations in:
+  - Machine learning algorithms and evaluation
+  - Data preprocessing and feature engineering
+  - Scientific computing with Python
+
+- Interested in collaborating with students, researchers, and developers working on open-source AI and science projects.
+
+---
+
+## Technical Skills
 
 | Category | Tools & Libraries |
 | :--- | :--- |
-| **Languages** | Python (Vanilla, Math, Sys) |
-| **Data Analytics** | Pandas, NumPy, SciPy |
-| **Machine Learning** | Scikit-Learn (Linear Regression, KNN, Decision Trees) |
-| **Visualization** | Matplotlib, Seaborn |
+| **Languages** | Python, JavaScript, HTML/CSS |
+| **Data Science** | Pandas, NumPy, SciPy |
+| **Machine Learning** | Scikit-Learn, Regression, Classification, Random Forest, Decision Trees |
+| **Visualization** | Matplotlib, Seaborn, Plotly |
+| **AI Development** | Vapi, LLM APIs, AI Agents |
+| **App Development** | Streamlit, React, Firebase |
+| **Tools** | Git, GitHub, VS Code, Google Colab |
 
 ---
 
-##  Let's Connect!
+##  Areas of Interest
 
-I am actively looking to connect with mentors, researchers, and peers who share a passion for space data and machine learning. 
-
-LinkedIn: [Connect with me on LinkedIn]([YOUR_LINKEDIN_URL_HERE](https://www.linkedin.com/in/akshara-bharath-456b66268/)) — Let's discuss data science, space exploration, or share research insights!
+- Computational Astrophysics & Exoplanet Science
+- Satellite Data & Remote Sensing
+- Machine Learning & AI Systems
+- Scientific Computing
 
 ---
+
+## Featured Projects
+
+### AI Voice Calling System
+An AI-powered calling infrastructure project using Vapi to create automated voice interactions, connecting structured data with real-time AI communication workflows.
+
+### Exoplanet Classification ML Model
+A machine learning pipeline analyzing stellar and planetary properties from NASA datasets to investigate patterns in exoplanet characteristics.
+
+### Satellite Land Cover Classification
+A machine learning project exploring classification of satellite imagery for Earth observation and geospatial analysis.
+
+### Science Olympiad AI Explorer
+An educational AI platform designed to help students explore science concepts through interactive learning tools.
+
+---
+
+🔗 LinkedIn: [Akshara Bharath](https://www.linkedin.com/in/akshara-bharath)
+
+⭐ Feel free to explore my repositories and follow my journey as I build at the intersection of science and artificial intelligence!
