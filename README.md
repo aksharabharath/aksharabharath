@@ -1,7 +1,5 @@
 # Hi, I'm Akshara! 👋
 
-![Profile Views](https://komarev.com/ghpvc/?username=aksharabharath&color=blue)
-
 ### Aspiring AI Engineer | Machine Learning for Science & Real-World Systems
 
 Welcome to my research and engineering portfolio! I am a sophomore at American High School exploring the intersection of **machine learning, computational science, and AI-powered systems**.
