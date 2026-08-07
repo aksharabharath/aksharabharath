@@ -1,71 +1,112 @@
 # Hi, I'm Akshara! 👋
 
-### Aspiring AI Engineer | Machine Learning for Science & Real-World Systems
+### Machine Learning • Computational Science • AI Systems
 
-Welcome to my research and engineering portfolio! I am a sophomore at American High School exploring the intersection of **machine learning, computational science, and AI-powered systems**.
+I'm a sophomore at American High School exploring how **machine learning can be used to study scientific problems and build real-world AI systems**.
 
-I build projects involving **scientific machine learning, geospatial data analysis, and AI infrastructure**, with interests spanning computational astrophysics, Earth observation, and applied artificial intelligence.
-
----
-
-## What I'm Working On
-
-- Building machine learning projects using real-world datasets, including:
-  - `exoplanet-classification-ml` — analyzing planetary and stellar properties using NASA Exoplanet Archive data
-  - `satellite-pixel-classifier` — exploring machine learning approaches for geospatial remote sensing
-
-- Developing AI-powered systems that combine machine learning with practical applications, including:
-  - Voice AI infrastructure and automated calling systems
-  - Data-driven decision-making pipelines
-
-- Strengthening foundations in:
-  - Machine learning algorithms and evaluation
-  - Data preprocessing and feature engineering
-  - Scientific computing with Python
-
-- Interested in collaborating with students, researchers, and developers working on open-source AI and science projects.
+My projects span **astrophysics, space weather, remote sensing, time-series forecasting, and AI-powered automation**. I enjoy working with real datasets, building end-to-end ML pipelines, and going beyond model accuracy to investigate **interpretability, robustness, uncertainty, and the scientific meaning behind predictions**.
 
 ---
 
-## Technical Skills
+## What I Build
 
-| Category | Tools & Libraries |
-| :--- | :--- |
-| **Languages** | Python, JavaScript, HTML/CSS |
-| **Data Science** | Pandas, NumPy, SciPy |
-| **Machine Learning** | Scikit-Learn, Regression, Classification, Random Forest, Decision Trees |
-| **Visualization** | Matplotlib, Seaborn, Plotly |
-| **AI Development** | Vapi, LLM APIs, AI Agents |
-| **App Development** | Streamlit, React, Firebase |
-| **Tools** | Git, GitHub, VS Code, Google Colab |
+### Computational Science & Scientific ML
+
+I use machine learning to investigate problems in astronomy, space science, and Earth observation.
+
+**[stellar-scope](https://github.com/aksharabharath/stellar-scope)**
+Exploring stellar and exoplanetary data through computational analysis and machine learning.
+
+**[geomagnetic-storm-forecasting-ml](https://github.com/aksharabharath/geomagnetic-storm-forecasting-ml)**
+A physics-informed **LSTM time-series model** for forecasting geomagnetic storms from solar-wind data. The project combines temporal deep learning with space-weather feature engineering.
+
+**[exoplanet-classification-ml](https://github.com/aksharabharath/exoplanet-classification-ml)**
+A scientific ML study investigating whether **host-star properties can predict gas-giant classification** in observed exoplanets, with interpretability, uncertainty, and robustness analysis.
+
+**[satellite-landcover-knn](https://github.com/aksharabharath/satellite-landcover-knn)**
+A K-Nearest Neighbors model for classifying **EuroSAT satellite imagery** into land-cover categories, exploring classical ML for remote sensing and computer vision.
 
 ---
 
-##  Areas of Interest
+### Applied AI & Automation
 
-- Computational Astrophysics & Exoplanet Science
-- Satellite Data & Remote Sensing
-- Machine Learning & AI Systems
-- Scientific Computing
+I also build AI systems that connect machine-learning models and language models to practical workflows.
+
+**[vapi-appointment-reminders](https://github.com/aksharabharath/vapi-appointment-reminders)**
+A voice-AI automation project using Vapi to build automated appointment reminder and calling workflows.
+
+I'm interested in the engineering side of AI as well—from model and API integration to automation, data pipelines, and usable interfaces.
+
+---
+
+## My Approach
+
+I like projects that go beyond simply training a model.
+
+My work often involves:
+
+* **Real-world scientific datasets**
+* Data cleaning and preprocessing
+* Feature engineering based on domain knowledge
+* Classical and deep learning approaches
+* Time-series modeling
+* Model evaluation and robustness testing
+* **Explainable ML and SHAP**
+* Uncertainty analysis
+* Data visualization
+* Reproducible computational workflows
+
+I'm particularly interested in the question:
+
+> **Can machine learning help us understand something about the real world—not just predict it?**
+
+---
+
+## Technical Stack
+
+| Area                     | Technologies                                                                   |
+| :----------------------- | :----------------------------------------------------------------------------- |
+| **Languages**            | Python, JavaScript, HTML/CSS                                                   |
+| **Machine Learning**     | Scikit-learn, XGBoost, LSTM, KNN, Random Forest                                |
+| **Scientific Computing** | NumPy, Pandas, SciPy                                                           |
+| **ML Analysis**          | Feature Engineering, SHAP, Model Evaluation, Uncertainty & Robustness Analysis |
+| **Visualization**        | Matplotlib, Seaborn, Plotly                                                    |
+| **AI / Automation**      | Vapi, LLM APIs, Voice AI                                                       |
+| **Applications**         | Streamlit, React, Firebase                                                     |
+| **Tools**                | Git, GitHub, Jupyter, VS Code, Google Colab                                    |
+
+---
+
+## Areas of Interest
+
+* Computational Astrophysics
+* Exoplanet & Stellar Science
+* Space Weather
+* Geomagnetic Storm Forecasting
+* Remote Sensing & Earth Observation
+* Scientific Machine Learning
+* Time-Series Modeling
+* Explainable & Physics-Informed ML
+* AI Systems & Automation
 
 ---
 
 ## Featured Projects
 
-### AI Voice Calling System
-An AI-powered calling infrastructure project using Vapi to create automated voice interactions, connecting structured data with real-time AI communication workflows.
-
-### Exoplanet Classification ML Model
-A machine learning pipeline analyzing stellar and planetary properties from NASA datasets to investigate patterns in exoplanet characteristics.
-
-### Satellite Land Cover Classification
-A machine learning project exploring classification of satellite imagery for Earth observation and geospatial analysis.
-
-### Science Olympiad AI Explorer
-An educational AI platform designed to help students explore science concepts through interactive learning tools.
+| Project                                 | Focus                                           |
+| :-------------------------------------- | :---------------------------------------------- |
+| **stellar-scope**                    | Stellar & exoplanet computational analysis      |
+| **geomagnetic-storm-forecasting-ml** | Physics-informed LSTM space-weather forecasting |
+| **exoplanet-classification-ml**      | Scientific ML + astrophysics + interpretability |
+| **satellite-landcover-knn**         | KNN + satellite imagery + remote sensing        |
+| **vapi-appointment-reminders**       | Voice AI + workflow automation                  |
 
 ---
 
-🔗 LinkedIn: [Akshara Bharath](https://www.linkedin.com/in/akshara-bharath)
+## Let's Connect
 
-⭐ Feel free to explore my repositories and follow my journey as I build at the intersection of science and artificial intelligence!
+I'm interested in connecting with students, researchers, and developers working in **machine learning, computational science, astronomy, space science, and AI systems**.
+
+🔗 **[LinkedIn](https://www.linkedin.com/in/akshara-bharath)**
+
+Explore my repositories to see what I'm building at the intersection of **science, machine learning, and AI engineering**.
