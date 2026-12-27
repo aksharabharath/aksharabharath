@@ -22,10 +22,6 @@ A scientific ML study of whether host-star temperature, radius, and metallicity 
 
 A classical ML pipeline for a EuroSAT RGB subset. Each 64×64 image is turned into hand-engineered color and brightness features, then classified with KNN and served through a Tkinter desktop app. Test accuracy on this three-class subset: **96.76%**.
 
-**[womens-50free-varsity-cutoff-analysis](https://github.com/aksharabharath/womens-50free-varsity-cutoff-analysis)**
-
-A data-analysis project using publicly sourced 50-yard freestyle times from 53 swimmers. It estimates a varsity cutoff from the sample and compares performance patterns across grade levels.
-
 ### Applied AI and engineering
 
 **[vapi-appointment-reminders](https://github.com/aksharabharath/vapi-appointment-reminders)**
