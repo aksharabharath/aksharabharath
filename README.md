@@ -1,112 +1,109 @@
-# Hi, I'm Akshara! 👋
+# Hi, I'm Akshara
 
-### Machine Learning • Computational Science • AI Systems
+### Scientific machine learning · Applied AI · Software for real problems
 
-I'm a sophomore at American High School exploring how **machine learning can be used to study scientific problems and build real-world AI systems**.
+I like taking a messy scientific or real-world problem, figuring out what the data and constraints actually are, and then building something that can be tested. Some of that work is computational: asking whether a model learned a meaningful pattern, not just a high score. Some of it is software: turning a confusing process into a tool someone can actually use.
 
-My projects span **astrophysics, space weather, remote sensing, time-series forecasting, and AI-powered automation**. I enjoy working with real datasets, building end-to-end ML pipelines, and going beyond model accuracy to investigate **interpretability, robustness, uncertainty, and the scientific meaning behind predictions**.
+I'm a high school student building a technical portfolio across scientific computing, machine learning, education technology, and civic software.
 
 ---
 
 ## What I Build
 
-### Computational Science & Scientific ML
+### Scientific computing and machine learning
 
-I use machine learning to investigate problems in astronomy, space science, and Earth observation.
-
-**[stellar-scope](https://github.com/aksharabharath/stellar-scope)**
-Exploring stellar and exoplanetary data through computational analysis and machine learning.
-
-**[geomagnetic-storm-forecasting-ml](https://github.com/aksharabharath/geomagnetic-storm-forecasting-ml)**
-A physics-informed **LSTM time-series model** for forecasting geomagnetic storms from solar-wind data. The project combines temporal deep learning with space-weather feature engineering.
+I work with real scientific and observational datasets, then spend as much time on evaluation as on the model itself.
 
 **[exoplanet-classification-ml](https://github.com/aksharabharath/exoplanet-classification-ml)**
-A scientific ML study investigating whether **host-star properties can predict gas-giant classification** in observed exoplanets, with interpretability, uncertainty, and robustness analysis.
+
+A scientific ML study of whether host-star temperature, radius, and metallicity contain predictive information about gas-giant classification. After selecting a Random Forest model, I evaluated calibration, robustness across splits, subgroup performance, and feature importance with SHAP and permutation analysis.
 
 **[satellite-landcover-knn](https://github.com/aksharabharath/satellite-landcover-knn)**
-A K-Nearest Neighbors model for classifying **EuroSAT satellite imagery** into land-cover categories, exploring classical ML for remote sensing and computer vision.
 
----
+A classical ML pipeline for a EuroSAT RGB subset. Each 64×64 image is turned into hand-engineered color and brightness features, then classified with KNN and served through a Tkinter desktop app. Test accuracy on this three-class subset: **96.76%**.
 
-### Applied AI & Automation
+**[womens-50free-varsity-cutoff-analysis](https://github.com/aksharabharath/womens-50free-varsity-cutoff-analysis)**
 
-I also build AI systems that connect machine-learning models and language models to practical workflows.
+A data-analysis project using publicly sourced 50-yard freestyle times from 53 swimmers. It estimates a varsity cutoff from the sample and compares performance patterns across grade levels.
+
+### Applied AI and engineering
 
 **[vapi-appointment-reminders](https://github.com/aksharabharath/vapi-appointment-reminders)**
-A voice-AI automation project using Vapi to build automated appointment reminder and calling workflows.
 
-I'm interested in the engineering side of AI as well—from model and API integration to automation, data pipelines, and usable interfaces.
+A voice-AI prototype that places appointment reminder calls, handles voicemail, classifies call outcomes, and logs the workflow in a Streamlit dashboard. Built with Vapi, OpenAI GPT-4o-mini, and SQLite. This is an experimental system, not a clinical product.
 
----
+### Education technology and interactive learning
 
-## My Approach
+**[Pip](https://github.com/aksharabharath/scioly_app_psic)**
 
-I like projects that go beyond simply training a model.
+A browser-based Science Olympiad Division B practice environment. Circuit Lab asks learners to predict and explain before meter readings appear, then responds with misconception-oriented feedback and a live series-circuit simulation. The catalog includes 23 event lessons and 46 practice items. Tests and synthetic evaluations measure the software, not student learning gains.
 
-My work often involves:
+### Civic technology and real-world applications
 
-* **Real-world scientific datasets**
-* Data cleaning and preprocessing
-* Feature engineering based on domain knowledge
-* Classical and deep learning approaches
-* Time-series modeling
-* Model evaluation and robustness testing
-* **Explainable ML and SHAP**
-* Uncertainty analysis
-* Data visualization
-* Reproducible computational workflows
+**[MarketKey](https://github.com/aksharabharath/MarketKey)**
 
-I'm particularly interested in the question:
-
-> **Can machine learning help us understand something about the real world—not just predict it?**
-
----
-
-## Technical Stack
-
-| Area                     | Technologies                                                                   |
-| :----------------------- | :----------------------------------------------------------------------------- |
-| **Languages**            | Python, JavaScript, HTML/CSS                                                   |
-| **Machine Learning**     | Scikit-learn, XGBoost, LSTM, KNN, Random Forest                                |
-| **Scientific Computing** | NumPy, Pandas, SciPy                                                           |
-| **ML Analysis**          | Feature Engineering, SHAP, Model Evaluation, Uncertainty & Robustness Analysis |
-| **Visualization**        | Matplotlib, Seaborn, Plotly                                                    |
-| **AI / Automation**      | Vapi, LLM APIs, Voice AI                                                       |
-| **Applications**         | Streamlit, React, Firebase                                                     |
-| **Tools**                | Git, GitHub, Jupyter, VS Code, Google Colab                                    |
-
----
-
-## Areas of Interest
-
-* Computational Astrophysics
-* Exoplanet & Stellar Science
-* Space Weather
-* Geomagnetic Storm Forecasting
-* Remote Sensing & Earth Observation
-* Scientific Machine Learning
-* Time-Series Modeling
-* Explainable & Physics-Informed ML
-* AI Systems & Automation
+A team-built web app that turns an Alameda County food-facility health permit packet into a guided, plain-language questionnaire, then fills the official PDF in the browser. Supports English, Spanish, Mandarin, and Hindi. Built with HTML, CSS, JavaScript, and `pdf-lib`. [Live demo](https://marketkey-one.vercel.app/). Submitted to the Congressional App Challenge and [certified by Hack Club](https://capitol.hackclub.com/gallery) as an open-source participant project.
 
 ---
 
 ## Featured Projects
 
-| Project                                 | Focus                                           |
-| :-------------------------------------- | :---------------------------------------------- |
-| **stellar-scope**                    | Stellar & exoplanet computational analysis      |
-| **geomagnetic-storm-forecasting-ml** | Physics-informed LSTM space-weather forecasting |
-| **exoplanet-classification-ml**      | Scientific ML + astrophysics + interpretability |
-| **satellite-landcover-knn**         | KNN + satellite imagery + remote sensing        |
-| **vapi-appointment-reminders**       | Voice AI + workflow automation                  |
+| Project | Focus |
+| :--- | :--- |
+| **[exoplanet-classification-ml](https://github.com/aksharabharath/exoplanet-classification-ml)** | Scientific ML + interpretability |
+| **[Pip](https://github.com/aksharabharath/scioly_app_psic)** | Science Olympiad practice software |
+| **[MarketKey](https://github.com/aksharabharath/MarketKey)** | Multilingual civic workflow |
+| **[satellite-landcover-knn](https://github.com/aksharabharath/satellite-landcover-knn)** | Classical ML on satellite imagery |
+| **[vapi-appointment-reminders](https://github.com/aksharabharath/vapi-appointment-reminders)** | Voice AI workflow automation |
+
+---
+
+## My Technical Approach
+
+I like projects that continue after the first working version.
+
+- Start from the problem domain, then decide what data and constraints matter
+- Clean and preprocess data before modeling
+- Engineer features when the representation is part of the question
+- Compare classical models carefully before reaching for something more complex
+- Evaluate with more than accuracy: held-out tests, error analysis, calibration, robustness
+- Use interpretability tools to inspect what a model relies on
+- Connect models or APIs to a usable interface when the point of the project is a working system
+
+The question I keep coming back to:
+
+> **Can a computational system help me understand the problem, not just produce an output?**
+
+---
+
+## Technical Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python, JavaScript, HTML/CSS |
+| **Machine learning** | scikit-learn, KNN, Random Forest, model evaluation, SHAP |
+| **Scientific computing** | NumPy, Pandas |
+| **Data analysis and visualization** | Matplotlib, Jupyter notebooks, descriptive statistics |
+| **AI and automation** | Vapi, OpenAI API, voice workflow prototypes |
+| **Application development** | Streamlit, Tkinter, Node.js, `pdf-lib`, Vercel |
+| **Tools** | Git, GitHub, VS Code, Google Colab |
+
+---
+
+## Areas of Interest
+
+- Scientific machine learning
+- Computational astrophysics
+- Applied machine learning
+- AI systems and workflow automation
+- Data-driven scientific investigation
+- Educational technology
+- Human-centered and civic software
 
 ---
 
 ## Let's Connect
 
-I'm interested in connecting with students, researchers, and developers working in **machine learning, computational science, astronomy, space science, and AI systems**.
+I'm glad to talk with students, researchers, and developers working on machine learning, computational science, education tools, or software for real community problems.
 
-🔗 **[LinkedIn](https://www.linkedin.com/in/akshara-bharath)**
-
-Explore my repositories to see what I'm building at the intersection of **science, machine learning, and AI engineering**.
+**[LinkedIn](https://www.linkedin.com/in/akshara-bharath)**
