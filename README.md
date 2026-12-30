@@ -1,44 +1,51 @@
 # Hi, I'm Akshara
 
-### Scientific machine learning · Applied AI · Software for real problems
+### Medical-image ML · Trustworthy model evaluation · Applied AI & software
 
-I like taking a messy scientific or real-world problem, figuring out what the data and constraints actually are, and then building something that can be tested. Some of that work is computational: asking whether a model learned a meaningful pattern, not just a high score. Some of it is software: turning a confusing process into a tool someone can actually use.
+I'm a high school student interested in building machine-learning systems that are useful, testable, and honest about their limits. My work spans medical-image classification, evaluation tooling, applied AI, and software for real people—with a growing interest in robotics and autonomy.
 
-I'm a high school student building a technical portfolio across scientific computing, machine learning, education technology, and civic software.
+I care about the full problem: understanding the data, building a model or tool, evaluating where it fails, and explaining what the results actually mean.
 
 ---
 
-## What I Build
+## Featured Work
 
-### Scientific computing and machine learning
+### Medical imaging and trustworthy ML
 
-I work with real scientific and observational datasets, then spend as much time on evaluation as on the model itself.
+**[EvalLab](https://github.com/aksharabharath/evallab)** · [Product overview](https://evallab-tau.vercel.app/)
 
-**[exoplanet-classification-ml](https://github.com/aksharabharath/exoplanet-classification-ml)**
+A versioned Python package for evaluation reports that go beyond accuracy: calibration, seed stability, subgroup performance, leakage checks, interpretability, image robustness, and CI regression checks. It includes a CLI, HTML/JSON reports, documentation, **26 tests**, GitHub Actions CI, and a v1.0.1 release. I used it for a PathMNIST evaluation case study.
 
-A scientific ML study of whether host-star temperature, radius, and metallicity contain predictive information about gas-giant classification. After selecting a Random Forest model, I evaluated calibration, robustness across splits, subgroup performance, and feature importance with SHAP and permutation analysis.
+**[pathmnist-computational-pathology](https://github.com/aksharabharath/pathmnist-computational-pathology)**
 
-**[satellite-landcover-knn](https://github.com/aksharabharath/satellite-landcover-knn)**
+A computational-pathology study on colorectal histology patches. I trained baseline, augmented, and larger CNNs, then investigated calibration, class-level errors, Grad-CAM, and robustness to blur, noise, brightness, and contrast changes. The key finding was that strong validation results did not transfer cleanly to an external-center test set: the larger model became overconfident and degraded under all 18 corruption conditions.
 
-A classical ML pipeline for a EuroSAT RGB subset. Each 64×64 image is turned into hand-engineered color and brightness features, then classified with KNN and served through a Tkinter desktop app. Test accuracy on this three-class subset: **96.76%**.
+### Education technology and civic software
 
-### Applied AI and engineering
+**[Pip — Science Olympiad practice](https://github.com/aksharabharath/scioly_app_psic)**
+
+A browser-based Science Olympiad Division B practice environment. Circuit Lab asks learners to predict and explain before showing meter readings, then responds with misconception-oriented feedback and a live series-circuit simulation. The catalog includes 23 event lessons and 46 practice items. Tests and synthetic evaluations measure the software, not student learning gains.
+
+**[MarketKey](https://github.com/aksharabharath/MarketKey)** · [Live demo](https://marketkey-one.vercel.app/)
+
+A team-built web app that turns an Alameda County food-facility health permit packet into a guided, plain-language questionnaire, then fills the official PDF in the browser. Supports English, Spanish, Mandarin, and Hindi. Built with HTML, CSS, JavaScript, and `pdf-lib`; submitted to the Congressional App Challenge and [certified by Hack Club](https://capitol.hackclub.com/gallery).
+
+### Applied AI and automation
 
 **[vapi-appointment-reminders](https://github.com/aksharabharath/vapi-appointment-reminders)**
 
-A voice-AI prototype that places appointment reminder calls, handles voicemail, classifies call outcomes, and logs the workflow in a Streamlit dashboard. Built with Vapi, OpenAI GPT-4o-mini, and SQLite. This is an experimental system, not a clinical product.
+An experimental voice-AI workflow that places appointment reminder calls, handles voicemail, classifies call outcomes, and logs results in a Streamlit dashboard. Built with Vapi, OpenAI GPT-4o-mini, TypeScript, Python, and SQLite. This is a workflow prototype, not a clinical product.
 
-### Education technology and interactive learning
+### Robotics and simulation · in progress
 
-**[Pip](https://github.com/aksharabharath/scioly_app_psic)**
+**[odometry-slip-study](https://github.com/aksharabharath/odometry-slip-study)**
 
-A browser-based Science Olympiad Division B practice environment. Circuit Lab asks learners to predict and explain before meter readings appear, then responds with misconception-oriented feedback and a live series-circuit simulation. The catalog includes 23 event lessons and 46 practice items. Tests and synthetic evaluations measure the software, not student learning gains.
+A small Python simulation studying how asymmetric wheel slip affects encoder-only odometry in a differential-drive robot. The repository currently contains the experimental plan; implementation, results, and report are in progress.
 
-### Civic technology and real-world applications
+### Earlier scientific ML
 
-**[MarketKey](https://github.com/aksharabharath/MarketKey)**
-
-A team-built web app that turns an Alameda County food-facility health permit packet into a guided, plain-language questionnaire, then fills the official PDF in the browser. Supports English, Spanish, Mandarin, and Hindi. Built with HTML, CSS, JavaScript, and `pdf-lib`. [Live demo](https://marketkey-one.vercel.app/). Submitted to the Congressional App Challenge and [certified by Hack Club](https://capitol.hackclub.com/gallery) as an open-source participant project.
+- **[exoplanet-classification-ml](https://github.com/aksharabharath/exoplanet-classification-ml):** predicting gas-giant classification from host-star properties, with repeated cross-validation, calibration, subgroup analysis, robustness checks, SHAP, and permutation importance.
+- **[satellite-landcover-knn](https://github.com/aksharabharath/satellite-landcover-knn):** classical ML on EuroSAT satellite imagery using hand-engineered RGB features, KNN, and a Tkinter application; 96.76% test accuracy on a three-class subset.
 
 ---
 
@@ -46,11 +53,12 @@ A team-built web app that turns an Alameda County food-facility health permit pa
 
 | Project | Focus |
 | :--- | :--- |
-| **[exoplanet-classification-ml](https://github.com/aksharabharath/exoplanet-classification-ml)** | Scientific ML + interpretability |
+| **[EvalLab](https://github.com/aksharabharath/evallab)** | Python evaluation toolkit · calibration, robustness, leakage, CI |
+| **[PathMNIST](https://github.com/aksharabharath/pathmnist-computational-pathology)** | Medical-image ML · calibration, Grad-CAM, robustness |
 | **[Pip](https://github.com/aksharabharath/scioly_app_psic)** | Science Olympiad practice software |
 | **[MarketKey](https://github.com/aksharabharath/MarketKey)** | Multilingual civic workflow |
 | **[satellite-landcover-knn](https://github.com/aksharabharath/satellite-landcover-knn)** | Classical ML on satellite imagery |
-| **[vapi-appointment-reminders](https://github.com/aksharabharath/vapi-appointment-reminders)** | Voice AI workflow automation |
+| **[odometry-slip-study](https://github.com/aksharabharath/odometry-slip-study)** | Robotics simulation · in progress |
 
 ---
 
@@ -59,16 +67,15 @@ A team-built web app that turns an Alameda County food-facility health permit pa
 I like projects that continue after the first working version.
 
 - Start from the problem domain, then decide what data and constraints matter
-- Clean and preprocess data before modeling
-- Engineer features when the representation is part of the question
-- Compare classical models carefully before reaching for something more complex
-- Evaluate with more than accuracy: held-out tests, error analysis, calibration, robustness
+- Evaluate with more than accuracy: held-out tests, calibration, error analysis, robustness
+- Treat evaluation as part of the product, not an afterthought
 - Use interpretability tools to inspect what a model relies on
-- Connect models or APIs to a usable interface when the point of the project is a working system
+- Connect models or APIs to a usable interface when the goal is a working system
+- Report negative and mixed results clearly instead of optimizing only for a better-looking score
 
 The question I keep coming back to:
 
-> **Can a computational system help me understand the problem, not just produce an output?**
+> **Can a computational system help me understand the problem—and can I show when it does not?**
 
 ---
 
@@ -76,30 +83,29 @@ The question I keep coming back to:
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | Python, JavaScript, HTML/CSS |
-| **Machine learning** | scikit-learn, KNN, Random Forest, model evaluation, SHAP |
-| **Scientific computing** | NumPy, Pandas |
-| **Data analysis and visualization** | Matplotlib, Jupyter notebooks, descriptive statistics |
-| **AI and automation** | Vapi, OpenAI API, voice workflow prototypes |
+| **Languages** | Python, JavaScript/TypeScript, HTML/CSS, SQLite |
+| **Machine learning** | PyTorch, scikit-learn, calibration, robustness testing, SHAP, Grad-CAM |
+| **Scientific computing** | NumPy, pandas, SciPy, Matplotlib, Jupyter |
+| **Software engineering** | unittest, GitHub Actions, Python packaging, CLI design, joblib |
 | **Application development** | Streamlit, Tkinter, Node.js, `pdf-lib`, Vercel |
+| **Robotics and design** | Onshape/CAD, FTC mechanical design and build experience; learning odometry and control software |
 | **Tools** | Git, GitHub, VS Code, Google Colab |
 
 ---
 
 ## Areas of Interest
 
+- Medical-image ML and computational pathology
+- Trustworthy ML: evaluation, calibration, robustness, and interpretability
+- Applied AI systems and workflow automation
+- Robotics perception, state estimation, and autonomy
+- Educational technology and human-centered software
 - Scientific machine learning
-- Computational astrophysics
-- Applied machine learning
-- AI systems and workflow automation
-- Data-driven scientific investigation
-- Educational technology
-- Human-centered and civic software
 
 ---
 
 ## Let's Connect
 
-I'm glad to talk with students, researchers, and developers working on machine learning, computational science, education tools, or software for real community problems.
+I'm glad to talk with students, researchers, and developers working on machine learning, medical imaging, evaluation tools, robotics, education technology, or software for real community problems.
 
 **[LinkedIn](https://www.linkedin.com/in/akshara-bharath)**
